@@ -22,9 +22,6 @@ function displayStandings(league, season) {
             <tbody>
     `;
 
-    league.teams[0].rank = 9999;
-    league.teams.sort((a, b) => a.rank - b.rank);
-
     for (const team of league.teams) {
         const rankString = team.rankTie? `T-${team.rank}`: `${team.rank}`;
 
@@ -75,8 +72,6 @@ function displayStandings(league, season) {
     `;
 
     html += printArrayAsList(league.mainRules);
-
-    html += `<ul><li>Eliott is not allowed to win.</li></ul>`;
 
     html += `
         </span>
@@ -1065,4 +1060,5 @@ async function main() {
 main();
 
 //  1. program that makes json easier to manage
-//  2. (maybe?) playoff chances
+//  2. playoff chances
+//  3. abstract out ranking logic and league structure to make it more customizable (and therefore commercial)
