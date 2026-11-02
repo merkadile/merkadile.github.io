@@ -597,13 +597,47 @@
             "id": 19,
             "week": "Playoffs",
             "forfeit": null,
-            "games": []
+            "games": [
+                {
+                    "team1Score": 18,
+                    "team2Score": 21
+                },
+                {
+                    "team1Score": 21,
+                    "team2Score": 10
+                },
+                {
+                    "team1Score": 17,
+                    "team2Score": 21
+                },
+                {
+                    "team1Score": 21,
+                    "team2Score": 6
+                },
+                {
+                    "team1Score": 11,
+                    "team2Score": 21
+                }
+            ]
         },
         {
             "id": 20,
             "week": "Playoffs",
             "forfeit": null,
-            "games": []
+            "games": [
+                {
+                    "team1Score": 21,
+                    "team2Score": 3
+                },
+                {
+                    "team1Score": 21,
+                    "team2Score": 18
+                },
+                {
+                    "team1Score": 21,
+                    "team2Score": 1
+                }
+            ]
         }
     ],
     "playoffs": {
