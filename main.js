@@ -1059,6 +1059,7 @@ async function main() {
 
 main();
 
-//  1. program that makes json easier to manage
-//  2. playoff chances
-//  3. abstract out ranking logic and league structure to make it more customizable (and therefore commercial)
+//  1. playoff match overviews look squished, so fix that
+//  2. program that makes json easier to manage
+//  3. playoff chances
+//  4. abstract out ranking logic and league structure to make it more customizable (and therefore commercial)
